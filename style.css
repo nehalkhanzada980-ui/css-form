@@ -1,0 +1,39 @@
+#note{
+    background-color: rgb(30, 30, 148);
+} 
+table{
+    border: solid;
+    background-color: aqua;
+}
+#mnote{
+    background-color: rgb(91, 91, 180)
+}
+#unnote{
+    background-color:rgb(102, 102, 219);
+    
+}
+#lnote{
+    background-color: rgb(102, 102, 219)
+}
+#knote{
+    background-color: rgb(91, 91, 189);
+}
+body{
+    background-color:white;
+}
+h1{ text-decoration: underline;
+    color: black;
+
+
+}
+td{
+    text-align: center;
+}
+fieldset{
+    height: 200px;
+    width: 300px;
+}
+legend{
+    font-style: italic ;
+}
+
